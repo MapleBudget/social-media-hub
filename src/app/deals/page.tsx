@@ -9,7 +9,7 @@ import { Dialog, DialogContent, DialogFooter, DialogHeader, DialogTitle } from "
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Textarea } from "@/components/ui/textarea"
-import { money, shortDate } from "@/lib/format"
+import { RATE_NOTE, money, shortDate, toUsd } from "@/lib/format"
 import { seedDeals } from "@/lib/seed"
 import { useStored } from "@/lib/store"
 import type { Deal, DealStage } from "@/lib/types"
@@ -53,14 +53,14 @@ function Card({ deal, onOpen }: { deal: Deal; onOpen: () => void }) {
 
 function Column({ col, deals, onOpen, onAdd }: { col: (typeof COLUMNS)[number]; deals: Deal[]; onOpen: (d: Deal) => void; onAdd: () => void }) {
   const { setNodeRef, isOver } = useDroppable({ id: col.key })
-  const total = deals.reduce((s, d) => s + d.value, 0)
+  const total = deals.reduce((s, d) => s + toUsd(d.value, d.currency), 0)
   return (
     <div ref={setNodeRef} className={cn("flex w-72 shrink-0 flex-col gap-2 rounded-2xl bg-muted/50 p-2", isOver && "ring-2 ring-primary/40")}>
       <div className="flex items-center gap-2 px-1.5 pt-1">
         <span className={cn("size-2 rounded-full", col.tone)} />
         <span className="text-sm font-semibold">{col.label}</span>
         <span className="text-xs text-muted-foreground">{deals.length}</span>
-        <span className="ml-auto text-xs tabular-nums text-muted-foreground">{deals.length ? money(total) : ""}</span>
+        <span title={RATE_NOTE} className="ml-auto text-xs tabular-nums text-muted-foreground">{deals.length ? money(total) : ""}</span>
         <button type="button" onClick={onAdd} aria-label={`Add to ${col.label}`} className="grid size-6 place-items-center rounded-md text-muted-foreground hover:bg-background"><Plus className="size-3.5" /></button>
       </div>
       <div className="flex min-h-24 flex-col gap-2">{deals.map((d) => <Card key={d.id} deal={d} onOpen={() => onOpen(d)} />)}</div>
@@ -76,10 +76,10 @@ export default function DealsPage() {
     const month = today().slice(0, 7)
     const owed = deals.filter((d) => d.stage === "posted")
     return {
-      pipeline: deals.filter((d) => OPEN.includes(d.stage)).reduce((s, d) => s + d.value, 0),
-      owed: owed.reduce((s, d) => s + d.value, 0),
+      pipeline: deals.filter((d) => OPEN.includes(d.stage)).reduce((s, d) => s + toUsd(d.value, d.currency), 0),
+      owed: owed.reduce((s, d) => s + toUsd(d.value, d.currency), 0),
       overdue: owed.filter((d) => d.dueDate < today()).length,
-      paid: deals.filter((d) => d.stage === "paid" && d.dueDate.startsWith(month.slice(0, 4))).reduce((s, d) => s + d.value, 0),
+      paid: deals.filter((d) => d.stage === "paid" && d.dueDate.startsWith(month.slice(0, 4))).reduce((s, d) => s + toUsd(d.value, d.currency), 0),
       won: deals.filter((d) => ["contract", "production", "posted", "paid"].includes(d.stage)).length,
       decided: deals.filter((d) => ["contract", "production", "posted", "paid", "lost"].includes(d.stage)).length,
     }
@@ -100,9 +100,9 @@ export default function DealsPage() {
       </PageHeader>
       <div className="grid gap-4 px-4 pb-8 md:px-6">
         <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">
-          <StatCard label="Open Pipeline" value={money(totals.pipeline)} hint="Prospect through In Production" />
-          <StatCard label="Owes Me" value={money(totals.owed)} hint={totals.overdue ? `${totals.overdue} overdue, follow up` : "Nothing overdue"} />
-          <StatCard label="Paid This Year" value={money(totals.paid)} hint="Deals marked Paid" />
+          <StatCard label="Open Pipeline" value={money(totals.pipeline)} hint="Prospect through In Production, in USD" title={RATE_NOTE} />
+          <StatCard label="Owes Me" value={money(totals.owed)} title={RATE_NOTE} hint={totals.overdue ? `${totals.overdue} overdue, follow up` : "Nothing overdue"} />
+          <StatCard label="Paid This Year" value={money(totals.paid)} hint="Deals marked Paid, in USD" title={RATE_NOTE} />
           <StatCard label="Win Rate" value={totals.decided ? `${Math.round((totals.won / totals.decided) * 100)}%` : "0%"} hint={`${totals.won} won of ${totals.decided} decided`} />
         </div>
         <DndContext id="deals-board" sensors={sensors} onDragEnd={onDragEnd}>

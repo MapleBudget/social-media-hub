@@ -2,10 +2,10 @@ import { ArrowDownRight, ArrowUpRight } from "lucide-react"
 import { Card } from "@/components/ui/card"
 import { cn } from "@/lib/utils"
 
-export function StatCard({ label, value, change, hint }: { label: string; value: string; change?: number; hint?: string }) {
+export function StatCard({ label, value, change, hint, title }: { label: string; value: string; change?: number; hint?: string; title?: string }) {
   const up = (change ?? 0) >= 0
   return (
-    <Card className="gap-1.5 px-4 py-4">
+    <Card className="gap-1.5 px-4 py-4" title={title}>
       <div className="text-xs font-medium text-muted-foreground">{label}</div>
       <div className="flex items-baseline gap-2">
         <div className="text-2xl font-semibold tracking-tight tabular-nums">{value}</div>

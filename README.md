@@ -18,7 +18,7 @@ I built this with Claude to run my own content as a part-time creator. It shows 
 - **Covers:** upload a video, scrub to the frame you like, write the title and export a 1080x1920 cover. It all happens in your browser.
 - **Settings:** connect your real accounts, and back up or restore your data.
 
-It starts with made-up demo numbers, so you can try everything right away.
+It starts with demo data, so you can try everything right away. The demo is set up as my account (Nelson Lee, @nelsonxlee), but every number, post, brand and deal in it is made up. Connect your own accounts to replace it with your real numbers.
 
 ## Quick Start
 
@@ -86,11 +86,15 @@ The hub builds to plain static files, so it runs anywhere.
 
 ## Make It Yours
 
+To put your own name on the demo, edit `creator` in `scripts/generate-demo.mjs` and run `npm run demo:data`. Your real name comes through automatically once you run `npm run sync`.
+
+
 | Part | Where |
 |---|---|
 | Pages | `src/app/` (Home, `calendar/`, `deals/`, `covers/`, `settings/`) |
 | Metric math (totals, deltas, best day) | `src/lib/metrics.ts` |
 | Deal stages, content statuses | `src/app/deals/page.tsx`, `src/lib/content.ts` |
+| Currency rates for deal totals | `USD_RATE` in `src/lib/format.ts` |
 | Cover layout | `src/lib/cover-canvas.ts` |
 | Colours and fonts | `src/app/globals.css` |
 | Demo data | `scripts/generate-demo.mjs` (run `npm run demo:data`) |

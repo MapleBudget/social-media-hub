@@ -65,7 +65,7 @@ for (let i = 0; i < 30; i++) {
 
 const metrics = {
   mode: "demo", generatedAt: TODAY.toISOString(),
-  creator: { name: "Alex Rivera", handle: "@alexmakes" },
+  creator: { name: "Nelson Lee", handle: "@nelsonxlee" },
   followers: { instagram: 48210, tiktok: 21940, youtube: 9875 },
   daily, posts,
   audience: {

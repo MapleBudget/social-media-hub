@@ -17,3 +17,8 @@ export const shortDate = (d: string) =>
   new Date(d.length === 10 ? `${d}T12:00:00Z` : d).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" })
 
 export const delta = (now: number, before: number) => (before ? (now - before) / before : 0)
+
+// Fixed Demo Exchange Rates To USD, So Deal Totals In Mixed Currencies Add Up. Edit These For Your Own Books.
+export const USD_RATE: Record<string, number> = { USD: 1, CAD: 0.72, EUR: 1.08, GBP: 1.27 }
+export const toUsd = (value: number, currency: string) => value * (USD_RATE[currency] ?? 1)
+export const RATE_NOTE = "Totals in USD at fixed demo rates: 1 CAD = 0.72 USD, 1 EUR = 1.08 USD, 1 GBP = 1.27 USD"
