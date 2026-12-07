@@ -1,0 +1,204 @@
+[
+  {
+    "id": "cal-01",
+    "title": "I Turned My Notes App Into A Second Brain",
+    "date": "2026-11-29",
+    "status": "posted",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  {
+    "id": "cal-02",
+    "title": "3 AI Tools I Use Every Morning",
+    "date": "2026-11-30",
+    "status": "posted",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-03",
+    "title": "How I Plan A Week Of Content In 1 Hour",
+    "date": "2026-12-02",
+    "status": "posted",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  {
+    "id": "cal-04",
+    "title": "This Free Tool Writes Better Hooks Than Me",
+    "date": "2026-12-03",
+    "status": "posted",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-05",
+    "title": "Stop Editing Videos Like It's 2020",
+    "date": "2026-12-05",
+    "status": "posted",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  {
+    "id": "cal-06",
+    "title": "My $0 Content Studio Setup",
+    "date": "2026-12-06",
+    "status": "posted",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-07",
+    "title": "How I Batch Film 10 Videos In One Afternoon",
+    "date": "2026-12-07",
+    "status": "scheduled",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  {
+    "id": "cal-08",
+    "title": "The Only Analytics Number That Matters",
+    "date": "2026-12-09",
+    "status": "scheduled",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-09",
+    "title": "I Let AI Run My Calendar For A Week",
+    "date": "2026-12-10",
+    "status": "editing",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  {
+    "id": "cal-10",
+    "title": "Orbit Fitness Sponsored Reel",
+    "date": "2026-12-12",
+    "status": "editing",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ],
+    "dealId": "deal-06"
+  },
+  {
+    "id": "cal-11",
+    "title": "The Desk Setup That Doubled My Output",
+    "date": "2026-12-13",
+    "status": "editing",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  {
+    "id": "cal-12",
+    "title": "How I Pitch Brands As A Small Creator",
+    "date": "2026-12-14",
+    "status": "editing",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-13",
+    "title": "Northwind Travel Sponsored Reel",
+    "date": "2026-12-16",
+    "status": "filming",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ],
+    "dealId": "deal-07"
+  },
+  {
+    "id": "cal-14",
+    "title": "My Exact Posting Schedule",
+    "date": "2026-12-17",
+    "status": "filming",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-15",
+    "title": "Build A Portfolio Site In 20 Minutes",
+    "date": "2026-12-19",
+    "status": "filming",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  {
+    "id": "cal-16",
+    "title": "Why Your Hook Is Losing People At 2 Seconds",
+    "date": "2026-12-20",
+    "status": "filming",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-17",
+    "title": "The Folder System I Use For Every Video",
+    "date": "2026-12-21",
+    "status": "idea",
+    "platforms": [
+      "instagram",
+      "tiktok",
+      "youtube"
+    ]
+  },
+  {
+    "id": "cal-18",
+    "title": "How I Write Scripts On My Phone",
+    "date": "2026-12-23",
+    "status": "idea",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  },
+  {
+    "id": "cal-19",
+    "title": "3 Free Fonts That Make Videos Look Expensive",
+    "date": "2026-12-24",
+    "status": "idea",
+    "platforms": [
+      "instagram"
+    ]
+  },
+  {
+    "id": "cal-20",
+    "title": "How I Track Every Brand Deal",
+    "date": "2026-12-26",
+    "status": "idea",
+    "platforms": [
+      "instagram",
+      "tiktok"
+    ]
+  }
+]

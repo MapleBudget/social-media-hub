@@ -1,0 +1,134 @@
+[
+  {
+    "id": "deal-01",
+    "brand": "Pixelpine",
+    "contact": "Sam (Partnerships)",
+    "value": 1800,
+    "currency": "USD",
+    "stage": "prospect",
+    "deliverable": "1 Instagram Reel",
+    "dueDate": "2027-01-06",
+    "notes": "Asked for rates and a media kit."
+  },
+  {
+    "id": "deal-02",
+    "brand": "Quillbox",
+    "contact": "Priya (Creator Team)",
+    "value": 1200,
+    "currency": "USD",
+    "stage": "prospect",
+    "deliverable": "2 TikToks",
+    "dueDate": "2027-01-10",
+    "notes": "Inbound from the contact form."
+  },
+  {
+    "id": "deal-03",
+    "brand": "Tidepool Coffee",
+    "contact": "Marco",
+    "value": 950,
+    "currency": "CAD",
+    "stage": "quoted",
+    "deliverable": "1 Reel + 3 Stories",
+    "dueDate": "2026-12-28",
+    "notes": "Sent a quote with 30 days of usage."
+  },
+  {
+    "id": "deal-04",
+    "brand": "Lumen Audio",
+    "contact": "Jordan (Agency)",
+    "value": 2400,
+    "currency": "USD",
+    "stage": "quoted",
+    "deliverable": "1 YouTube Short + 1 Reel",
+    "dueDate": "2026-12-25",
+    "notes": "Waiting on the brand to approve the budget."
+  },
+  {
+    "id": "deal-05",
+    "brand": "Cadence CRM",
+    "contact": "Ava",
+    "value": 2100,
+    "currency": "USD",
+    "stage": "contract",
+    "deliverable": "1 Reel, 60 days usage",
+    "dueDate": "2026-12-19",
+    "notes": "Contract out for signature."
+  },
+  {
+    "id": "deal-06",
+    "brand": "Orbit Fitness",
+    "contact": "Leo",
+    "value": 1500,
+    "currency": "USD",
+    "stage": "production",
+    "deliverable": "1 Reel",
+    "dueDate": "2026-12-13",
+    "notes": "Script approved, filming Thursday."
+  },
+  {
+    "id": "deal-07",
+    "brand": "Northwind Travel",
+    "contact": "Mia (Agency)",
+    "value": 3200,
+    "currency": "USD",
+    "stage": "production",
+    "deliverable": "2 Reels + link in bio",
+    "dueDate": "2026-12-16",
+    "notes": "Draft 1 due Friday."
+  },
+  {
+    "id": "deal-08",
+    "brand": "Sparrow Mail",
+    "contact": "Noah",
+    "value": 1100,
+    "currency": "USD",
+    "stage": "posted",
+    "deliverable": "1 TikTok",
+    "dueDate": "2026-12-03",
+    "notes": "Posted. Invoice sent, net 30."
+  },
+  {
+    "id": "deal-09",
+    "brand": "Mosaic Fonts",
+    "contact": "Ivy",
+    "value": 800,
+    "currency": "USD",
+    "stage": "posted",
+    "deliverable": "1 Reel",
+    "dueDate": "2026-11-25",
+    "notes": "Posted. Payment overdue, follow up."
+  },
+  {
+    "id": "deal-10",
+    "brand": "Arcfield AI",
+    "contact": "Ethan",
+    "value": 2600,
+    "currency": "USD",
+    "stage": "paid",
+    "deliverable": "1 Reel + partnership ads",
+    "dueDate": "2026-11-17",
+    "notes": "Paid in full."
+  },
+  {
+    "id": "deal-11",
+    "brand": "Pebble Notes",
+    "contact": "Zoe",
+    "value": 1400,
+    "currency": "CAD",
+    "stage": "paid",
+    "deliverable": "1 Reel",
+    "dueDate": "2026-11-06",
+    "notes": "Paid."
+  },
+  {
+    "id": "deal-12",
+    "brand": "Brightline Studio",
+    "contact": "Kai",
+    "value": 2000,
+    "currency": "USD",
+    "stage": "lost",
+    "deliverable": "2 Reels",
+    "dueDate": "2026-11-22",
+    "notes": "Went with a bigger creator."
+  }
+]

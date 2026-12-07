@@ -1,0 +1,2947 @@
+{
+  "mode": "demo",
+  "generatedAt": "2026-12-07T00:00:00.000Z",
+  "creator": {
+    "name": "Alex Rivera",
+    "handle": "@alexmakes"
+  },
+  "followers": {
+    "instagram": 48210,
+    "tiktok": 21940,
+    "youtube": 9875
+  },
+  "daily": [
+    {
+      "date": "2026-09-09",
+      "platform": "instagram",
+      "views": 7345,
+      "reach": 5186,
+      "engaged": 466,
+      "followersGained": 34,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-09-09",
+      "platform": "tiktok",
+      "views": 5701,
+      "reach": 3787,
+      "engaged": 271,
+      "followersGained": 29,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-09",
+      "platform": "youtube",
+      "views": 3094,
+      "reach": 2031,
+      "engaged": 186,
+      "followersGained": 14,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-10",
+      "platform": "instagram",
+      "views": 11847,
+      "reach": 8442,
+      "engaged": 660,
+      "followersGained": 73,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-09-10",
+      "platform": "tiktok",
+      "views": 5948,
+      "reach": 4038,
+      "engaged": 332,
+      "followersGained": 27,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-10",
+      "platform": "youtube",
+      "views": 3073,
+      "reach": 2017,
+      "engaged": 161,
+      "followersGained": 18,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-11",
+      "platform": "instagram",
+      "views": 8272,
+      "reach": 5493,
+      "engaged": 383,
+      "followersGained": 44,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-09-11",
+      "platform": "tiktok",
+      "views": 4595,
+      "reach": 2940,
+      "engaged": 269,
+      "followersGained": 23,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-11",
+      "platform": "youtube",
+      "views": 2637,
+      "reach": 1742,
+      "engaged": 130,
+      "followersGained": 11,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-12",
+      "platform": "instagram",
+      "views": 9238,
+      "reach": 6172,
+      "engaged": 581,
+      "followersGained": 52,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-09-12",
+      "platform": "tiktok",
+      "views": 3943,
+      "reach": 2728,
+      "engaged": 222,
+      "followersGained": 19,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-12",
+      "platform": "youtube",
+      "views": 2375,
+      "reach": 1477,
+      "engaged": 109,
+      "followersGained": 12,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-13",
+      "platform": "instagram",
+      "views": 19602,
+      "reach": 13018,
+      "engaged": 967,
+      "followersGained": 115,
+      "followersLost": 29
+    },
+    {
+      "date": "2026-09-13",
+      "platform": "tiktok",
+      "views": 8828,
+      "reach": 5656,
+      "engaged": 497,
+      "followersGained": 51,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-09-13",
+      "platform": "youtube",
+      "views": 4926,
+      "reach": 3248,
+      "engaged": 275,
+      "followersGained": 23,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-14",
+      "platform": "instagram",
+      "views": 10775,
+      "reach": 6919,
+      "engaged": 590,
+      "followersGained": 65,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-09-14",
+      "platform": "tiktok",
+      "views": 5856,
+      "reach": 3889,
+      "engaged": 362,
+      "followersGained": 35,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-14",
+      "platform": "youtube",
+      "views": 3300,
+      "reach": 2069,
+      "engaged": 177,
+      "followersGained": 20,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-15",
+      "platform": "instagram",
+      "views": 10460,
+      "reach": 7433,
+      "engaged": 582,
+      "followersGained": 62,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-09-15",
+      "platform": "tiktok",
+      "views": 6490,
+      "reach": 4487,
+      "engaged": 343,
+      "followersGained": 28,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-09-15",
+      "platform": "youtube",
+      "views": 2891,
+      "reach": 2002,
+      "engaged": 160,
+      "followersGained": 17,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-16",
+      "platform": "instagram",
+      "views": 8489,
+      "reach": 5590,
+      "engaged": 502,
+      "followersGained": 43,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-09-16",
+      "platform": "tiktok",
+      "views": 4318,
+      "reach": 3070,
+      "engaged": 249,
+      "followersGained": 25,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-16",
+      "platform": "youtube",
+      "views": 2750,
+      "reach": 1824,
+      "engaged": 136,
+      "followersGained": 17,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-17",
+      "platform": "instagram",
+      "views": 9362,
+      "reach": 6584,
+      "engaged": 522,
+      "followersGained": 57,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-09-17",
+      "platform": "tiktok",
+      "views": 6733,
+      "reach": 4280,
+      "engaged": 398,
+      "followersGained": 35,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-09-17",
+      "platform": "youtube",
+      "views": 3509,
+      "reach": 2260,
+      "engaged": 168,
+      "followersGained": 20,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-18",
+      "platform": "instagram",
+      "views": 9039,
+      "reach": 6297,
+      "engaged": 502,
+      "followersGained": 56,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-09-18",
+      "platform": "tiktok",
+      "views": 4929,
+      "reach": 3374,
+      "engaged": 222,
+      "followersGained": 24,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-18",
+      "platform": "youtube",
+      "views": 2432,
+      "reach": 1687,
+      "engaged": 129,
+      "followersGained": 13,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-19",
+      "platform": "instagram",
+      "views": 6779,
+      "reach": 4278,
+      "engaged": 437,
+      "followersGained": 30,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-19",
+      "platform": "tiktok",
+      "views": 4353,
+      "reach": 2891,
+      "engaged": 262,
+      "followersGained": 27,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-19",
+      "platform": "youtube",
+      "views": 2559,
+      "reach": 1743,
+      "engaged": 163,
+      "followersGained": 14,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-20",
+      "platform": "instagram",
+      "views": 8098,
+      "reach": 5232,
+      "engaged": 491,
+      "followersGained": 35,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-09-20",
+      "platform": "tiktok",
+      "views": 4040,
+      "reach": 2621,
+      "engaged": 232,
+      "followersGained": 24,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-20",
+      "platform": "youtube",
+      "views": 2613,
+      "reach": 1680,
+      "engaged": 163,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-21",
+      "platform": "instagram",
+      "views": 11541,
+      "reach": 7321,
+      "engaged": 583,
+      "followersGained": 62,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-09-21",
+      "platform": "tiktok",
+      "views": 6975,
+      "reach": 4623,
+      "engaged": 339,
+      "followersGained": 33,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-21",
+      "platform": "youtube",
+      "views": 3439,
+      "reach": 2190,
+      "engaged": 205,
+      "followersGained": 17,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-22",
+      "platform": "instagram",
+      "views": 10643,
+      "reach": 6898,
+      "engaged": 483,
+      "followersGained": 46,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-09-22",
+      "platform": "tiktok",
+      "views": 5174,
+      "reach": 3424,
+      "engaged": 291,
+      "followersGained": 22,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-22",
+      "platform": "youtube",
+      "views": 2715,
+      "reach": 1901,
+      "engaged": 169,
+      "followersGained": 12,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-23",
+      "platform": "instagram",
+      "views": 10830,
+      "reach": 7637,
+      "engaged": 618,
+      "followersGained": 63,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-09-23",
+      "platform": "tiktok",
+      "views": 4950,
+      "reach": 3531,
+      "engaged": 320,
+      "followersGained": 25,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-09-23",
+      "platform": "youtube",
+      "views": 3002,
+      "reach": 2120,
+      "engaged": 176,
+      "followersGained": 14,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-24",
+      "platform": "instagram",
+      "views": 12844,
+      "reach": 8933,
+      "engaged": 704,
+      "followersGained": 74,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-09-24",
+      "platform": "tiktok",
+      "views": 5927,
+      "reach": 4019,
+      "engaged": 302,
+      "followersGained": 34,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-09-24",
+      "platform": "youtube",
+      "views": 3452,
+      "reach": 2480,
+      "engaged": 224,
+      "followersGained": 20,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-25",
+      "platform": "instagram",
+      "views": 8179,
+      "reach": 5620,
+      "engaged": 500,
+      "followersGained": 38,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-09-25",
+      "platform": "tiktok",
+      "views": 5570,
+      "reach": 3856,
+      "engaged": 315,
+      "followersGained": 29,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-25",
+      "platform": "youtube",
+      "views": 2997,
+      "reach": 1947,
+      "engaged": 153,
+      "followersGained": 15,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-09-26",
+      "platform": "instagram",
+      "views": 9546,
+      "reach": 6038,
+      "engaged": 458,
+      "followersGained": 41,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-09-26",
+      "platform": "tiktok",
+      "views": 5530,
+      "reach": 3578,
+      "engaged": 324,
+      "followersGained": 32,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-26",
+      "platform": "youtube",
+      "views": 2621,
+      "reach": 1874,
+      "engaged": 126,
+      "followersGained": 14,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-27",
+      "platform": "instagram",
+      "views": 9610,
+      "reach": 6489,
+      "engaged": 516,
+      "followersGained": 50,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-09-27",
+      "platform": "tiktok",
+      "views": 4707,
+      "reach": 3161,
+      "engaged": 285,
+      "followersGained": 25,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-27",
+      "platform": "youtube",
+      "views": 2073,
+      "reach": 1433,
+      "engaged": 111,
+      "followersGained": 11,
+      "followersLost": 2
+    },
+    {
+      "date": "2026-09-28",
+      "platform": "instagram",
+      "views": 13294,
+      "reach": 8711,
+      "engaged": 772,
+      "followersGained": 75,
+      "followersLost": 17
+    },
+    {
+      "date": "2026-09-28",
+      "platform": "tiktok",
+      "views": 6421,
+      "reach": 4580,
+      "engaged": 412,
+      "followersGained": 39,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-28",
+      "platform": "youtube",
+      "views": 3668,
+      "reach": 2460,
+      "engaged": 209,
+      "followersGained": 21,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-09-29",
+      "platform": "instagram",
+      "views": 12524,
+      "reach": 8970,
+      "engaged": 750,
+      "followersGained": 62,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-09-29",
+      "platform": "tiktok",
+      "views": 6227,
+      "reach": 4477,
+      "engaged": 376,
+      "followersGained": 35,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-09-29",
+      "platform": "youtube",
+      "views": 3286,
+      "reach": 2363,
+      "engaged": 160,
+      "followersGained": 19,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-09-30",
+      "platform": "instagram",
+      "views": 9681,
+      "reach": 6884,
+      "engaged": 505,
+      "followersGained": 41,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-09-30",
+      "platform": "tiktok",
+      "views": 6083,
+      "reach": 4359,
+      "engaged": 368,
+      "followersGained": 30,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-09-30",
+      "platform": "youtube",
+      "views": 3272,
+      "reach": 2065,
+      "engaged": 206,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-01",
+      "platform": "instagram",
+      "views": 10470,
+      "reach": 7417,
+      "engaged": 618,
+      "followersGained": 61,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-01",
+      "platform": "tiktok",
+      "views": 7079,
+      "reach": 4932,
+      "engaged": 337,
+      "followersGained": 35,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-01",
+      "platform": "youtube",
+      "views": 3506,
+      "reach": 2405,
+      "engaged": 162,
+      "followersGained": 15,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-02",
+      "platform": "instagram",
+      "views": 8621,
+      "reach": 6026,
+      "engaged": 445,
+      "followersGained": 38,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-02",
+      "platform": "tiktok",
+      "views": 6167,
+      "reach": 4271,
+      "engaged": 296,
+      "followersGained": 37,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-02",
+      "platform": "youtube",
+      "views": 3224,
+      "reach": 2273,
+      "engaged": 204,
+      "followersGained": 20,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-03",
+      "platform": "instagram",
+      "views": 7181,
+      "reach": 5038,
+      "engaged": 462,
+      "followersGained": 43,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-03",
+      "platform": "tiktok",
+      "views": 4238,
+      "reach": 2809,
+      "engaged": 262,
+      "followersGained": 24,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-03",
+      "platform": "youtube",
+      "views": 2228,
+      "reach": 1577,
+      "engaged": 139,
+      "followersGained": 10,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-04",
+      "platform": "instagram",
+      "views": 9285,
+      "reach": 6218,
+      "engaged": 479,
+      "followersGained": 46,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-10-04",
+      "platform": "tiktok",
+      "views": 3738,
+      "reach": 2511,
+      "engaged": 206,
+      "followersGained": 22,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-04",
+      "platform": "youtube",
+      "views": 2084,
+      "reach": 1389,
+      "engaged": 131,
+      "followersGained": 11,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-05",
+      "platform": "instagram",
+      "views": 12378,
+      "reach": 8630,
+      "engaged": 783,
+      "followersGained": 71,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-10-05",
+      "platform": "tiktok",
+      "views": 6380,
+      "reach": 4280,
+      "engaged": 321,
+      "followersGained": 32,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-05",
+      "platform": "youtube",
+      "views": 3246,
+      "reach": 2158,
+      "engaged": 196,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-06",
+      "platform": "instagram",
+      "views": 9273,
+      "reach": 5798,
+      "engaged": 570,
+      "followersGained": 47,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-10-06",
+      "platform": "tiktok",
+      "views": 5164,
+      "reach": 3512,
+      "engaged": 300,
+      "followersGained": 26,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-06",
+      "platform": "youtube",
+      "views": 2889,
+      "reach": 1884,
+      "engaged": 153,
+      "followersGained": 14,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-07",
+      "platform": "instagram",
+      "views": 12464,
+      "reach": 8077,
+      "engaged": 710,
+      "followersGained": 73,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-10-07",
+      "platform": "tiktok",
+      "views": 6969,
+      "reach": 4664,
+      "engaged": 336,
+      "followersGained": 40,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-07",
+      "platform": "youtube",
+      "views": 2925,
+      "reach": 2052,
+      "engaged": 143,
+      "followersGained": 18,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-08",
+      "platform": "instagram",
+      "views": 12967,
+      "reach": 9328,
+      "engaged": 841,
+      "followersGained": 77,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-10-08",
+      "platform": "tiktok",
+      "views": 7029,
+      "reach": 4490,
+      "engaged": 428,
+      "followersGained": 41,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-08",
+      "platform": "youtube",
+      "views": 3763,
+      "reach": 2499,
+      "engaged": 192,
+      "followersGained": 19,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-09",
+      "platform": "instagram",
+      "views": 11287,
+      "reach": 7435,
+      "engaged": 690,
+      "followersGained": 60,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-10-09",
+      "platform": "tiktok",
+      "views": 4819,
+      "reach": 3382,
+      "engaged": 281,
+      "followersGained": 24,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-10-09",
+      "platform": "youtube",
+      "views": 3415,
+      "reach": 2140,
+      "engaged": 219,
+      "followersGained": 16,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-10",
+      "platform": "instagram",
+      "views": 10713,
+      "reach": 7043,
+      "engaged": 633,
+      "followersGained": 56,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-10",
+      "platform": "tiktok",
+      "views": 4437,
+      "reach": 2948,
+      "engaged": 245,
+      "followersGained": 22,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-10-10",
+      "platform": "youtube",
+      "views": 2664,
+      "reach": 1779,
+      "engaged": 162,
+      "followersGained": 14,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-11",
+      "platform": "instagram",
+      "views": 7861,
+      "reach": 5386,
+      "engaged": 355,
+      "followersGained": 42,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-11",
+      "platform": "tiktok",
+      "views": 5661,
+      "reach": 4007,
+      "engaged": 290,
+      "followersGained": 35,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-11",
+      "platform": "youtube",
+      "views": 2517,
+      "reach": 1794,
+      "engaged": 121,
+      "followersGained": 13,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-12",
+      "platform": "instagram",
+      "views": 11556,
+      "reach": 8045,
+      "engaged": 644,
+      "followersGained": 56,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-10-12",
+      "platform": "tiktok",
+      "views": 7557,
+      "reach": 5055,
+      "engaged": 461,
+      "followersGained": 43,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-12",
+      "platform": "youtube",
+      "views": 3771,
+      "reach": 2611,
+      "engaged": 202,
+      "followersGained": 22,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-13",
+      "platform": "instagram",
+      "views": 10224,
+      "reach": 6495,
+      "engaged": 539,
+      "followersGained": 56,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-13",
+      "platform": "tiktok",
+      "views": 5457,
+      "reach": 3394,
+      "engaged": 250,
+      "followersGained": 26,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-13",
+      "platform": "youtube",
+      "views": 2909,
+      "reach": 2026,
+      "engaged": 147,
+      "followersGained": 17,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-14",
+      "platform": "instagram",
+      "views": 9939,
+      "reach": 6402,
+      "engaged": 600,
+      "followersGained": 49,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-14",
+      "platform": "tiktok",
+      "views": 5371,
+      "reach": 3542,
+      "engaged": 244,
+      "followersGained": 26,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-10-14",
+      "platform": "youtube",
+      "views": 2884,
+      "reach": 1822,
+      "engaged": 133,
+      "followersGained": 12,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-15",
+      "platform": "instagram",
+      "views": 14634,
+      "reach": 9775,
+      "engaged": 898,
+      "followersGained": 81,
+      "followersLost": 17
+    },
+    {
+      "date": "2026-10-15",
+      "platform": "tiktok",
+      "views": 6204,
+      "reach": 4181,
+      "engaged": 300,
+      "followersGained": 27,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-15",
+      "platform": "youtube",
+      "views": 4393,
+      "reach": 2980,
+      "engaged": 203,
+      "followersGained": 27,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-16",
+      "platform": "instagram",
+      "views": 11300,
+      "reach": 7472,
+      "engaged": 597,
+      "followersGained": 67,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-10-16",
+      "platform": "tiktok",
+      "views": 5448,
+      "reach": 3478,
+      "engaged": 348,
+      "followersGained": 30,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-16",
+      "platform": "youtube",
+      "views": 3744,
+      "reach": 2411,
+      "engaged": 234,
+      "followersGained": 22,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-17",
+      "platform": "instagram",
+      "views": 9524,
+      "reach": 6611,
+      "engaged": 599,
+      "followersGained": 54,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-10-17",
+      "platform": "tiktok",
+      "views": 5742,
+      "reach": 3955,
+      "engaged": 303,
+      "followersGained": 27,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-17",
+      "platform": "youtube",
+      "views": 2715,
+      "reach": 1692,
+      "engaged": 157,
+      "followersGained": 13,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-18",
+      "platform": "instagram",
+      "views": 10855,
+      "reach": 7153,
+      "engaged": 507,
+      "followersGained": 51,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-10-18",
+      "platform": "tiktok",
+      "views": 5050,
+      "reach": 3554,
+      "engaged": 299,
+      "followersGained": 26,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-18",
+      "platform": "youtube",
+      "views": 2631,
+      "reach": 1712,
+      "engaged": 140,
+      "followersGained": 16,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-19",
+      "platform": "instagram",
+      "views": 11794,
+      "reach": 7974,
+      "engaged": 743,
+      "followersGained": 50,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-10-19",
+      "platform": "tiktok",
+      "views": 7151,
+      "reach": 4914,
+      "engaged": 438,
+      "followersGained": 41,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-10-19",
+      "platform": "youtube",
+      "views": 4386,
+      "reach": 2893,
+      "engaged": 236,
+      "followersGained": 24,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-20",
+      "platform": "instagram",
+      "views": 11071,
+      "reach": 7755,
+      "engaged": 552,
+      "followersGained": 68,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-10-20",
+      "platform": "tiktok",
+      "views": 8034,
+      "reach": 5211,
+      "engaged": 503,
+      "followersGained": 43,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-20",
+      "platform": "youtube",
+      "views": 3669,
+      "reach": 2338,
+      "engaged": 202,
+      "followersGained": 18,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-21",
+      "platform": "instagram",
+      "views": 10928,
+      "reach": 6860,
+      "engaged": 673,
+      "followersGained": 64,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-10-21",
+      "platform": "tiktok",
+      "views": 6145,
+      "reach": 4209,
+      "engaged": 391,
+      "followersGained": 35,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-10-21",
+      "platform": "youtube",
+      "views": 4116,
+      "reach": 2803,
+      "engaged": 203,
+      "followersGained": 22,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-22",
+      "platform": "instagram",
+      "views": 11377,
+      "reach": 7969,
+      "engaged": 730,
+      "followersGained": 63,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-22",
+      "platform": "tiktok",
+      "views": 7841,
+      "reach": 5186,
+      "engaged": 413,
+      "followersGained": 45,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-10-22",
+      "platform": "youtube",
+      "views": 3616,
+      "reach": 2366,
+      "engaged": 187,
+      "followersGained": 16,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-23",
+      "platform": "instagram",
+      "views": 11132,
+      "reach": 7953,
+      "engaged": 584,
+      "followersGained": 61,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-23",
+      "platform": "tiktok",
+      "views": 5259,
+      "reach": 3644,
+      "engaged": 301,
+      "followersGained": 25,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-23",
+      "platform": "youtube",
+      "views": 3795,
+      "reach": 2443,
+      "engaged": 176,
+      "followersGained": 18,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-24",
+      "platform": "instagram",
+      "views": 11947,
+      "reach": 7467,
+      "engaged": 545,
+      "followersGained": 55,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-10-24",
+      "platform": "tiktok",
+      "views": 5630,
+      "reach": 3523,
+      "engaged": 314,
+      "followersGained": 24,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-10-24",
+      "platform": "youtube",
+      "views": 2604,
+      "reach": 1863,
+      "engaged": 139,
+      "followersGained": 16,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-25",
+      "platform": "instagram",
+      "views": 11054,
+      "reach": 7221,
+      "engaged": 704,
+      "followersGained": 48,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-25",
+      "platform": "tiktok",
+      "views": 4288,
+      "reach": 3078,
+      "engaged": 205,
+      "followersGained": 23,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-25",
+      "platform": "youtube",
+      "views": 2907,
+      "reach": 1946,
+      "engaged": 155,
+      "followersGained": 14,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-26",
+      "platform": "instagram",
+      "views": 12847,
+      "reach": 8890,
+      "engaged": 823,
+      "followersGained": 66,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-10-26",
+      "platform": "tiktok",
+      "views": 8603,
+      "reach": 5341,
+      "engaged": 398,
+      "followersGained": 40,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-10-26",
+      "platform": "youtube",
+      "views": 4053,
+      "reach": 2831,
+      "engaged": 228,
+      "followersGained": 20,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-27",
+      "platform": "instagram",
+      "views": 12178,
+      "reach": 8679,
+      "engaged": 698,
+      "followersGained": 72,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-10-27",
+      "platform": "tiktok",
+      "views": 6306,
+      "reach": 4169,
+      "engaged": 305,
+      "followersGained": 37,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-27",
+      "platform": "youtube",
+      "views": 3692,
+      "reach": 2373,
+      "engaged": 166,
+      "followersGained": 16,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-28",
+      "platform": "instagram",
+      "views": 12975,
+      "reach": 8704,
+      "engaged": 826,
+      "followersGained": 68,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-10-28",
+      "platform": "tiktok",
+      "views": 7803,
+      "reach": 4846,
+      "engaged": 362,
+      "followersGained": 41,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-10-28",
+      "platform": "youtube",
+      "views": 4242,
+      "reach": 2740,
+      "engaged": 271,
+      "followersGained": 23,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-29",
+      "platform": "instagram",
+      "views": 12962,
+      "reach": 9240,
+      "engaged": 639,
+      "followersGained": 79,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-10-29",
+      "platform": "tiktok",
+      "views": 7973,
+      "reach": 4943,
+      "engaged": 478,
+      "followersGained": 42,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-29",
+      "platform": "youtube",
+      "views": 3277,
+      "reach": 2336,
+      "engaged": 206,
+      "followersGained": 17,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-10-30",
+      "platform": "instagram",
+      "views": 13709,
+      "reach": 9353,
+      "engaged": 857,
+      "followersGained": 74,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-10-30",
+      "platform": "tiktok",
+      "views": 7294,
+      "reach": 5077,
+      "engaged": 336,
+      "followersGained": 32,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-10-30",
+      "platform": "youtube",
+      "views": 3416,
+      "reach": 2268,
+      "engaged": 157,
+      "followersGained": 20,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-10-31",
+      "platform": "instagram",
+      "views": 12212,
+      "reach": 7640,
+      "engaged": 610,
+      "followersGained": 60,
+      "followersLost": 17
+    },
+    {
+      "date": "2026-10-31",
+      "platform": "tiktok",
+      "views": 4675,
+      "reach": 3211,
+      "engaged": 240,
+      "followersGained": 20,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-10-31",
+      "platform": "youtube",
+      "views": 2648,
+      "reach": 1835,
+      "engaged": 146,
+      "followersGained": 16,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-11-01",
+      "platform": "instagram",
+      "views": 10523,
+      "reach": 7355,
+      "engaged": 555,
+      "followersGained": 45,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-11-01",
+      "platform": "tiktok",
+      "views": 5248,
+      "reach": 3730,
+      "engaged": 331,
+      "followersGained": 23,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-01",
+      "platform": "youtube",
+      "views": 2540,
+      "reach": 1581,
+      "engaged": 149,
+      "followersGained": 14,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-11-02",
+      "platform": "instagram",
+      "views": 14084,
+      "reach": 9493,
+      "engaged": 891,
+      "followersGained": 65,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-11-02",
+      "platform": "tiktok",
+      "views": 8457,
+      "reach": 5489,
+      "engaged": 504,
+      "followersGained": 52,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-11-02",
+      "platform": "youtube",
+      "views": 4450,
+      "reach": 2938,
+      "engaged": 251,
+      "followersGained": 25,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-03",
+      "platform": "instagram",
+      "views": 52229,
+      "reach": 36488,
+      "engaged": 2754,
+      "followersGained": 232,
+      "followersLost": 52
+    },
+    {
+      "date": "2026-11-03",
+      "platform": "tiktok",
+      "views": 26292,
+      "reach": 18639,
+      "engaged": 1640,
+      "followersGained": 112,
+      "followersLost": 28
+    },
+    {
+      "date": "2026-11-03",
+      "platform": "youtube",
+      "views": 16442,
+      "reach": 10232,
+      "engaged": 753,
+      "followersGained": 82,
+      "followersLost": 24
+    },
+    {
+      "date": "2026-11-04",
+      "platform": "instagram",
+      "views": 10738,
+      "reach": 6804,
+      "engaged": 671,
+      "followersGained": 59,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-11-04",
+      "platform": "tiktok",
+      "views": 7480,
+      "reach": 4776,
+      "engaged": 456,
+      "followersGained": 36,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-11-04",
+      "platform": "youtube",
+      "views": 3573,
+      "reach": 2264,
+      "engaged": 195,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-05",
+      "platform": "instagram",
+      "views": 15347,
+      "reach": 9640,
+      "engaged": 757,
+      "followersGained": 77,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-11-05",
+      "platform": "tiktok",
+      "views": 8469,
+      "reach": 5835,
+      "engaged": 516,
+      "followersGained": 37,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-11-05",
+      "platform": "youtube",
+      "views": 4056,
+      "reach": 2723,
+      "engaged": 251,
+      "followersGained": 24,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-06",
+      "platform": "instagram",
+      "views": 10109,
+      "reach": 6802,
+      "engaged": 614,
+      "followersGained": 50,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-11-06",
+      "platform": "tiktok",
+      "views": 7114,
+      "reach": 4632,
+      "engaged": 358,
+      "followersGained": 38,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-06",
+      "platform": "youtube",
+      "views": 3864,
+      "reach": 2626,
+      "engaged": 199,
+      "followersGained": 20,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-07",
+      "platform": "instagram",
+      "views": 11222,
+      "reach": 8072,
+      "engaged": 579,
+      "followersGained": 69,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-11-07",
+      "platform": "tiktok",
+      "views": 6068,
+      "reach": 3981,
+      "engaged": 314,
+      "followersGained": 29,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-07",
+      "platform": "youtube",
+      "views": 3721,
+      "reach": 2667,
+      "engaged": 206,
+      "followersGained": 21,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-08",
+      "platform": "instagram",
+      "views": 9044,
+      "reach": 5978,
+      "engaged": 506,
+      "followersGained": 48,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-11-08",
+      "platform": "tiktok",
+      "views": 6684,
+      "reach": 4217,
+      "engaged": 316,
+      "followersGained": 33,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-08",
+      "platform": "youtube",
+      "views": 3700,
+      "reach": 2540,
+      "engaged": 200,
+      "followersGained": 18,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-11-09",
+      "platform": "instagram",
+      "views": 14936,
+      "reach": 10670,
+      "engaged": 863,
+      "followersGained": 77,
+      "followersLost": 22
+    },
+    {
+      "date": "2026-11-09",
+      "platform": "tiktok",
+      "views": 9280,
+      "reach": 6081,
+      "engaged": 425,
+      "followersGained": 49,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-11-09",
+      "platform": "youtube",
+      "views": 5168,
+      "reach": 3467,
+      "engaged": 303,
+      "followersGained": 26,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-10",
+      "platform": "instagram",
+      "views": 14999,
+      "reach": 10506,
+      "engaged": 942,
+      "followersGained": 80,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-11-10",
+      "platform": "tiktok",
+      "views": 6678,
+      "reach": 4792,
+      "engaged": 324,
+      "followersGained": 32,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-10",
+      "platform": "youtube",
+      "views": 4421,
+      "reach": 2913,
+      "engaged": 230,
+      "followersGained": 20,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-11",
+      "platform": "instagram",
+      "views": 14905,
+      "reach": 9327,
+      "engaged": 733,
+      "followersGained": 73,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-11-11",
+      "platform": "tiktok",
+      "views": 5989,
+      "reach": 4017,
+      "engaged": 332,
+      "followersGained": 36,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-11-11",
+      "platform": "youtube",
+      "views": 3872,
+      "reach": 2632,
+      "engaged": 191,
+      "followersGained": 21,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-12",
+      "platform": "instagram",
+      "views": 14751,
+      "reach": 9792,
+      "engaged": 870,
+      "followersGained": 75,
+      "followersLost": 20
+    },
+    {
+      "date": "2026-11-12",
+      "platform": "tiktok",
+      "views": 6773,
+      "reach": 4670,
+      "engaged": 352,
+      "followersGained": 32,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-12",
+      "platform": "youtube",
+      "views": 4763,
+      "reach": 3017,
+      "engaged": 289,
+      "followersGained": 24,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-13",
+      "platform": "instagram",
+      "views": 12149,
+      "reach": 7730,
+      "engaged": 603,
+      "followersGained": 71,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-13",
+      "platform": "tiktok",
+      "views": 7290,
+      "reach": 4561,
+      "engaged": 398,
+      "followersGained": 35,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-11-13",
+      "platform": "youtube",
+      "views": 3185,
+      "reach": 1981,
+      "engaged": 162,
+      "followersGained": 17,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-14",
+      "platform": "instagram",
+      "views": 13254,
+      "reach": 9199,
+      "engaged": 859,
+      "followersGained": 60,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-14",
+      "platform": "tiktok",
+      "views": 5627,
+      "reach": 3740,
+      "engaged": 324,
+      "followersGained": 34,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-11-14",
+      "platform": "youtube",
+      "views": 3731,
+      "reach": 2539,
+      "engaged": 228,
+      "followersGained": 19,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-15",
+      "platform": "instagram",
+      "views": 10896,
+      "reach": 7615,
+      "engaged": 501,
+      "followersGained": 46,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-11-15",
+      "platform": "tiktok",
+      "views": 6659,
+      "reach": 4542,
+      "engaged": 392,
+      "followersGained": 40,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-15",
+      "platform": "youtube",
+      "views": 2590,
+      "reach": 1837,
+      "engaged": 133,
+      "followersGained": 14,
+      "followersLost": 3
+    },
+    {
+      "date": "2026-11-16",
+      "platform": "instagram",
+      "views": 16935,
+      "reach": 11928,
+      "engaged": 1074,
+      "followersGained": 85,
+      "followersLost": 25
+    },
+    {
+      "date": "2026-11-16",
+      "platform": "tiktok",
+      "views": 7407,
+      "reach": 5183,
+      "engaged": 345,
+      "followersGained": 33,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-11-16",
+      "platform": "youtube",
+      "views": 5521,
+      "reach": 3881,
+      "engaged": 327,
+      "followersGained": 29,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-17",
+      "platform": "instagram",
+      "views": 11871,
+      "reach": 7563,
+      "engaged": 567,
+      "followersGained": 70,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-11-17",
+      "platform": "tiktok",
+      "views": 9157,
+      "reach": 5874,
+      "engaged": 415,
+      "followersGained": 49,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-17",
+      "platform": "youtube",
+      "views": 3424,
+      "reach": 2346,
+      "engaged": 220,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-18",
+      "platform": "instagram",
+      "views": 12654,
+      "reach": 8583,
+      "engaged": 770,
+      "followersGained": 75,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-11-18",
+      "platform": "tiktok",
+      "views": 7090,
+      "reach": 4895,
+      "engaged": 439,
+      "followersGained": 38,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-18",
+      "platform": "youtube",
+      "views": 3787,
+      "reach": 2409,
+      "engaged": 175,
+      "followersGained": 17,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-19",
+      "platform": "instagram",
+      "views": 14478,
+      "reach": 9332,
+      "engaged": 686,
+      "followersGained": 63,
+      "followersLost": 21
+    },
+    {
+      "date": "2026-11-19",
+      "platform": "tiktok",
+      "views": 7209,
+      "reach": 4643,
+      "engaged": 378,
+      "followersGained": 38,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-19",
+      "platform": "youtube",
+      "views": 4605,
+      "reach": 2887,
+      "engaged": 224,
+      "followersGained": 25,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-20",
+      "platform": "instagram",
+      "views": 13396,
+      "reach": 8971,
+      "engaged": 615,
+      "followersGained": 79,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-20",
+      "platform": "tiktok",
+      "views": 6609,
+      "reach": 4439,
+      "engaged": 317,
+      "followersGained": 30,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-11-20",
+      "platform": "youtube",
+      "views": 3632,
+      "reach": 2356,
+      "engaged": 214,
+      "followersGained": 18,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-21",
+      "platform": "instagram",
+      "views": 11203,
+      "reach": 7678,
+      "engaged": 674,
+      "followersGained": 53,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-11-21",
+      "platform": "tiktok",
+      "views": 7072,
+      "reach": 4733,
+      "engaged": 429,
+      "followersGained": 40,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-21",
+      "platform": "youtube",
+      "views": 3891,
+      "reach": 2508,
+      "engaged": 192,
+      "followersGained": 23,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "instagram",
+      "views": 12645,
+      "reach": 8887,
+      "engaged": 636,
+      "followersGained": 70,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "tiktok",
+      "views": 5802,
+      "reach": 4162,
+      "engaged": 294,
+      "followersGained": 33,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-22",
+      "platform": "youtube",
+      "views": 2867,
+      "reach": 1839,
+      "engaged": 169,
+      "followersGained": 16,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-23",
+      "platform": "instagram",
+      "views": 15525,
+      "reach": 10772,
+      "engaged": 994,
+      "followersGained": 92,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-23",
+      "platform": "tiktok",
+      "views": 9729,
+      "reach": 6184,
+      "engaged": 502,
+      "followersGained": 47,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-11-23",
+      "platform": "youtube",
+      "views": 4600,
+      "reach": 3131,
+      "engaged": 254,
+      "followersGained": 23,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "instagram",
+      "views": 12273,
+      "reach": 8249,
+      "engaged": 593,
+      "followersGained": 61,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "tiktok",
+      "views": 9547,
+      "reach": 6115,
+      "engaged": 549,
+      "followersGained": 42,
+      "followersLost": 13
+    },
+    {
+      "date": "2026-11-24",
+      "platform": "youtube",
+      "views": 4647,
+      "reach": 3016,
+      "engaged": 251,
+      "followersGained": 28,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "instagram",
+      "views": 49568,
+      "reach": 34424,
+      "engaged": 2263,
+      "followersGained": 296,
+      "followersLost": 55
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "tiktok",
+      "views": 30048,
+      "reach": 19175,
+      "engaged": 1584,
+      "followersGained": 169,
+      "followersLost": 42
+    },
+    {
+      "date": "2026-11-25",
+      "platform": "youtube",
+      "views": 16977,
+      "reach": 11942,
+      "engaged": 837,
+      "followersGained": 95,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-26",
+      "platform": "instagram",
+      "views": 13718,
+      "reach": 9345,
+      "engaged": 864,
+      "followersGained": 69,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-11-26",
+      "platform": "tiktok",
+      "views": 9269,
+      "reach": 6339,
+      "engaged": 441,
+      "followersGained": 41,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-11-26",
+      "platform": "youtube",
+      "views": 4032,
+      "reach": 2729,
+      "engaged": 217,
+      "followersGained": 18,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-27",
+      "platform": "instagram",
+      "views": 15121,
+      "reach": 9856,
+      "engaged": 948,
+      "followersGained": 73,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-11-27",
+      "platform": "tiktok",
+      "views": 7086,
+      "reach": 4806,
+      "engaged": 326,
+      "followersGained": 41,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-11-27",
+      "platform": "youtube",
+      "views": 3575,
+      "reach": 2285,
+      "engaged": 199,
+      "followersGained": 18,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "instagram",
+      "views": 11007,
+      "reach": 7496,
+      "engaged": 697,
+      "followersGained": 57,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "tiktok",
+      "views": 6525,
+      "reach": 4602,
+      "engaged": 383,
+      "followersGained": 36,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-11-28",
+      "platform": "youtube",
+      "views": 4153,
+      "reach": 2970,
+      "engaged": 195,
+      "followersGained": 19,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "instagram",
+      "views": 9239,
+      "reach": 6648,
+      "engaged": 471,
+      "followersGained": 40,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "tiktok",
+      "views": 5799,
+      "reach": 4092,
+      "engaged": 313,
+      "followersGained": 32,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-11-29",
+      "platform": "youtube",
+      "views": 4065,
+      "reach": 2869,
+      "engaged": 199,
+      "followersGained": 19,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-11-30",
+      "platform": "instagram",
+      "views": 18178,
+      "reach": 11820,
+      "engaged": 820,
+      "followersGained": 92,
+      "followersLost": 23
+    },
+    {
+      "date": "2026-11-30",
+      "platform": "tiktok",
+      "views": 9786,
+      "reach": 6930,
+      "engaged": 574,
+      "followersGained": 47,
+      "followersLost": 14
+    },
+    {
+      "date": "2026-11-30",
+      "platform": "youtube",
+      "views": 5345,
+      "reach": 3719,
+      "engaged": 257,
+      "followersGained": 24,
+      "followersLost": 7
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "instagram",
+      "views": 13964,
+      "reach": 8995,
+      "engaged": 907,
+      "followersGained": 70,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "tiktok",
+      "views": 7571,
+      "reach": 5000,
+      "engaged": 452,
+      "followersGained": 41,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-12-01",
+      "platform": "youtube",
+      "views": 5246,
+      "reach": 3453,
+      "engaged": 281,
+      "followersGained": 23,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "instagram",
+      "views": 13949,
+      "reach": 10004,
+      "engaged": 780,
+      "followersGained": 62,
+      "followersLost": 20
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "tiktok",
+      "views": 6826,
+      "reach": 4513,
+      "engaged": 309,
+      "followersGained": 42,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-12-02",
+      "platform": "youtube",
+      "views": 4039,
+      "reach": 2673,
+      "engaged": 209,
+      "followersGained": 23,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "instagram",
+      "views": 16208,
+      "reach": 11119,
+      "engaged": 901,
+      "followersGained": 80,
+      "followersLost": 16
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "tiktok",
+      "views": 8566,
+      "reach": 5915,
+      "engaged": 396,
+      "followersGained": 51,
+      "followersLost": 12
+    },
+    {
+      "date": "2026-12-03",
+      "platform": "youtube",
+      "views": 3945,
+      "reach": 2670,
+      "engaged": 252,
+      "followersGained": 20,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "instagram",
+      "views": 14951,
+      "reach": 9336,
+      "engaged": 898,
+      "followersGained": 71,
+      "followersLost": 21
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "tiktok",
+      "views": 8754,
+      "reach": 5615,
+      "engaged": 501,
+      "followersGained": 51,
+      "followersLost": 10
+    },
+    {
+      "date": "2026-12-04",
+      "platform": "youtube",
+      "views": 4522,
+      "reach": 3083,
+      "engaged": 278,
+      "followersGained": 26,
+      "followersLost": 6
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "instagram",
+      "views": 11295,
+      "reach": 8129,
+      "engaged": 568,
+      "followersGained": 65,
+      "followersLost": 11
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "tiktok",
+      "views": 6360,
+      "reach": 4144,
+      "engaged": 366,
+      "followersGained": 27,
+      "followersLost": 8
+    },
+    {
+      "date": "2026-12-05",
+      "platform": "youtube",
+      "views": 4259,
+      "reach": 2850,
+      "engaged": 268,
+      "followersGained": 23,
+      "followersLost": 5
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "instagram",
+      "views": 13093,
+      "reach": 8230,
+      "engaged": 763,
+      "followersGained": 64,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "tiktok",
+      "views": 6113,
+      "reach": 3873,
+      "engaged": 325,
+      "followersGained": 29,
+      "followersLost": 9
+    },
+    {
+      "date": "2026-12-06",
+      "platform": "youtube",
+      "views": 3098,
+      "reach": 2020,
+      "engaged": 154,
+      "followersGained": 19,
+      "followersLost": 4
+    },
+    {
+      "date": "2026-12-07",
+      "platform": "instagram",
+      "views": 18785,
+      "reach": 11906,
+      "engaged": 1001,
+      "followersGained": 88,
+      "followersLost": 18
+    },
+    {
+      "date": "2026-12-07",
+      "platform": "tiktok",
+      "views": 10634,
+      "reach": 7519,
+      "engaged": 610,
+      "followersGained": 62,
+      "followersLost": 15
+    },
+    {
+      "date": "2026-12-07",
+      "platform": "youtube",
+      "views": 4089,
+      "reach": 2737,
+      "engaged": 257,
+      "followersGained": 25,
+      "followersLost": 4
+    }
+  ],
+  "posts": [
+    {
+      "id": "post-01",
+      "platform": "instagram",
+      "title": "I Turned My Notes App Into A Second Brain",
+      "date": "2026-12-06T18:47:00.000Z",
+      "durationSec": 64,
+      "views": 124476,
+      "reach": 96069,
+      "likes": 4099,
+      "comments": 431,
+      "shares": 1962,
+      "saves": 2475,
+      "avgWatchSec": 23.5,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-02",
+      "platform": "tiktok",
+      "title": "3 AI Tools I Use Every Morning",
+      "date": "2026-12-03T19:38:00.000Z",
+      "durationSec": 24,
+      "views": 10343,
+      "reach": 7409,
+      "likes": 311,
+      "comments": 26,
+      "shares": 101,
+      "saves": 89,
+      "avgWatchSec": 6.6,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-03",
+      "platform": "instagram",
+      "title": "How I Plan A Week Of Content In 1 Hour",
+      "date": "2026-12-01T15:35:00.000Z",
+      "durationSec": 87,
+      "views": 7939,
+      "reach": 6578,
+      "likes": 242,
+      "comments": 39,
+      "shares": 57,
+      "saves": 50,
+      "avgWatchSec": 45.3,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-04",
+      "platform": "youtube",
+      "title": "This Free Tool Writes Better Hooks Than Me",
+      "date": "2026-11-27T18:27:00.000Z",
+      "durationSec": 70,
+      "views": 62642,
+      "reach": 51141,
+      "likes": 2365,
+      "comments": 219,
+      "shares": 746,
+      "saves": 862,
+      "avgWatchSec": 26.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-05",
+      "platform": "tiktok",
+      "title": "Stop Editing Videos Like It's 2020",
+      "date": "2026-11-24T19:05:00.000Z",
+      "durationSec": 49,
+      "views": 11161,
+      "reach": 8580,
+      "likes": 586,
+      "comments": 56,
+      "shares": 69,
+      "saves": 97,
+      "avgWatchSec": 25.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-06",
+      "platform": "instagram",
+      "title": "My $0 Content Studio Setup",
+      "date": "2026-11-22T19:17:00.000Z",
+      "durationSec": 25,
+      "views": 9592,
+      "reach": 7844,
+      "likes": 417,
+      "comments": 57,
+      "shares": 52,
+      "saves": 132,
+      "avgWatchSec": 8,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-07",
+      "platform": "instagram",
+      "title": "How I Batch Film 10 Videos In One Afternoon",
+      "date": "2026-11-18T17:42:00.000Z",
+      "durationSec": 36,
+      "views": 176868,
+      "reach": 135980,
+      "likes": 10281,
+      "comments": 879,
+      "shares": 861,
+      "saves": 2308,
+      "avgWatchSec": 17.4,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-08",
+      "platform": "tiktok",
+      "title": "The Only Analytics Number That Matters",
+      "date": "2026-11-16T13:19:00.000Z",
+      "durationSec": 66,
+      "views": 9140,
+      "reach": 6722,
+      "likes": 482,
+      "comments": 31,
+      "shares": 37,
+      "saves": 74,
+      "avgWatchSec": 29.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-09",
+      "platform": "youtube",
+      "title": "I Let AI Run My Calendar For A Week",
+      "date": "2026-11-14T22:10:00.000Z",
+      "durationSec": 49,
+      "views": 67441,
+      "reach": 47647,
+      "likes": 3350,
+      "comments": 398,
+      "shares": 699,
+      "saves": 1393,
+      "avgWatchSec": 20.2,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-10",
+      "platform": "instagram",
+      "title": "Turn Any Blog Post Into 5 Short Videos",
+      "date": "2026-11-10T19:03:00.000Z",
+      "durationSec": 47,
+      "views": 4605,
+      "reach": 3486,
+      "likes": 161,
+      "comments": 11,
+      "shares": 33,
+      "saves": 43,
+      "avgWatchSec": 25.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-11",
+      "platform": "tiktok",
+      "title": "The Desk Setup That Doubled My Output",
+      "date": "2026-11-07T19:04:00.000Z",
+      "durationSec": 43,
+      "views": 77778,
+      "reach": 62667,
+      "likes": 3124,
+      "comments": 447,
+      "shares": 418,
+      "saves": 1178,
+      "avgWatchSec": 12.8,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-12",
+      "platform": "instagram",
+      "title": "How I Pitch Brands As A Small Creator",
+      "date": "2026-11-04T21:06:00.000Z",
+      "durationSec": 40,
+      "views": 13495,
+      "reach": 10864,
+      "likes": 620,
+      "comments": 49,
+      "shares": 62,
+      "saves": 108,
+      "avgWatchSec": 14.1,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-13",
+      "platform": "instagram",
+      "title": "Make Thumbnails People Actually Click",
+      "date": "2026-11-02T16:44:00.000Z",
+      "durationSec": 50,
+      "views": 12732,
+      "reach": 10079,
+      "likes": 586,
+      "comments": 26,
+      "shares": 58,
+      "saves": 104,
+      "avgWatchSec": 18.5,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-14",
+      "platform": "youtube",
+      "title": "My Exact Posting Schedule",
+      "date": "2026-10-30T17:22:00.000Z",
+      "durationSec": 75,
+      "views": 11366,
+      "reach": 8060,
+      "likes": 514,
+      "comments": 51,
+      "shares": 90,
+      "saves": 155,
+      "avgWatchSec": 27.1,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-15",
+      "platform": "instagram",
+      "title": "Build A Portfolio Site In 20 Minutes",
+      "date": "2026-10-27T15:07:00.000Z",
+      "durationSec": 70,
+      "views": 5799,
+      "reach": 4086,
+      "likes": 254,
+      "comments": 30,
+      "shares": 35,
+      "saves": 44,
+      "avgWatchSec": 31.6,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-16",
+      "platform": "instagram",
+      "title": "Why Your Hook Is Losing People At 2 Seconds",
+      "date": "2026-10-24T15:09:00.000Z",
+      "durationSec": 86,
+      "views": 17258,
+      "reach": 14451,
+      "likes": 648,
+      "comments": 79,
+      "shares": 157,
+      "saves": 236,
+      "avgWatchSec": 38.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-17",
+      "platform": "tiktok",
+      "title": "The Folder System I Use For Every Video",
+      "date": "2026-10-21T14:31:00.000Z",
+      "durationSec": 44,
+      "views": 47054,
+      "reach": 38779,
+      "likes": 1939,
+      "comments": 263,
+      "shares": 407,
+      "saves": 420,
+      "avgWatchSec": 18.7,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-18",
+      "platform": "instagram",
+      "title": "How I Write Scripts On My Phone",
+      "date": "2026-10-18T16:16:00.000Z",
+      "durationSec": 68,
+      "views": 25852,
+      "reach": 20343,
+      "likes": 1518,
+      "comments": 138,
+      "shares": 178,
+      "saves": 304,
+      "avgWatchSec": 17.1,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-19",
+      "platform": "youtube",
+      "title": "3 Free Fonts That Make Videos Look Expensive",
+      "date": "2026-10-15T17:43:00.000Z",
+      "durationSec": 37,
+      "views": 2428,
+      "reach": 1702,
+      "likes": 129,
+      "comments": 9,
+      "shares": 22,
+      "saves": 25,
+      "avgWatchSec": 13.5,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-20",
+      "platform": "tiktok",
+      "title": "How I Track Every Brand Deal",
+      "date": "2026-10-12T18:18:00.000Z",
+      "durationSec": 67,
+      "views": 46547,
+      "reach": 36505,
+      "likes": 1668,
+      "comments": 171,
+      "shares": 372,
+      "saves": 945,
+      "avgWatchSec": 25,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-21",
+      "platform": "instagram",
+      "title": "The Caption Formula I Use Every Time",
+      "date": "2026-10-10T15:54:00.000Z",
+      "durationSec": 61,
+      "views": 137876,
+      "reach": 103498,
+      "likes": 5671,
+      "comments": 739,
+      "shares": 2088,
+      "saves": 1025,
+      "avgWatchSec": 17.6,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-22",
+      "platform": "instagram",
+      "title": "I Tried Posting Every Day For 30 Days",
+      "date": "2026-10-06T20:58:00.000Z",
+      "durationSec": 54,
+      "views": 25904,
+      "reach": 21877,
+      "likes": 828,
+      "comments": 102,
+      "shares": 132,
+      "saves": 236,
+      "avgWatchSec": 14.1,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-23",
+      "platform": "tiktok",
+      "title": "Turn Voice Memos Into Scripts",
+      "date": "2026-10-03T16:47:00.000Z",
+      "durationSec": 42,
+      "views": 11402,
+      "reach": 8023,
+      "likes": 660,
+      "comments": 54,
+      "shares": 88,
+      "saves": 101,
+      "avgWatchSec": 19.9,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-24",
+      "platform": "youtube",
+      "title": "The Lighting Trick For Under $30",
+      "date": "2026-10-01T21:26:00.000Z",
+      "durationSec": 86,
+      "views": 4039,
+      "reach": 3395,
+      "likes": 142,
+      "comments": 18,
+      "shares": 22,
+      "saves": 32,
+      "avgWatchSec": 42.9,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-25",
+      "platform": "instagram",
+      "title": "How I Reply To Every Comment In 10 Minutes",
+      "date": "2026-09-28T15:43:00.000Z",
+      "durationSec": 67,
+      "views": 25693,
+      "reach": 19723,
+      "likes": 1440,
+      "comments": 98,
+      "shares": 226,
+      "saves": 343,
+      "avgWatchSec": 34.5,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-26",
+      "platform": "tiktok",
+      "title": "My Content Pillars, Explained",
+      "date": "2026-09-25T16:43:00.000Z",
+      "durationSec": 28,
+      "views": 18695,
+      "reach": 13656,
+      "likes": 780,
+      "comments": 100,
+      "shares": 162,
+      "saves": 242,
+      "avgWatchSec": 7.5,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-27",
+      "platform": "instagram",
+      "title": "Edit Faster With These 5 Shortcuts",
+      "date": "2026-09-21T16:57:00.000Z",
+      "durationSec": 70,
+      "views": 14962,
+      "reach": 12677,
+      "likes": 764,
+      "comments": 58,
+      "shares": 147,
+      "saves": 206,
+      "avgWatchSec": 28.6,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-28",
+      "platform": "instagram",
+      "title": "What I Learned From My Worst Video",
+      "date": "2026-09-18T19:15:00.000Z",
+      "durationSec": 70,
+      "views": 25359,
+      "reach": 20195,
+      "likes": 1119,
+      "comments": 115,
+      "shares": 142,
+      "saves": 209,
+      "avgWatchSec": 30.1,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-29",
+      "platform": "youtube",
+      "title": "How To Repurpose One Video Everywhere",
+      "date": "2026-09-16T18:52:00.000Z",
+      "durationSec": 58,
+      "views": 7697,
+      "reach": 6345,
+      "likes": 298,
+      "comments": 44,
+      "shares": 36,
+      "saves": 73,
+      "avgWatchSec": 23.3,
+      "url": "https://example.com/post"
+    },
+    {
+      "id": "post-30",
+      "platform": "instagram",
+      "title": "The Tool That Plans My Posts For Me",
+      "date": "2026-09-12T21:22:00.000Z",
+      "durationSec": 45,
+      "views": 8495,
+      "reach": 7139,
+      "likes": 365,
+      "comments": 47,
+      "shares": 63,
+      "saves": 118,
+      "avgWatchSec": 12.2,
+      "url": "https://example.com/post"
+    }
+  ],
+  "audience": {
+    "countries": [
+      {
+        "label": "United States",
+        "share": 0.34
+      },
+      {
+        "label": "Canada",
+        "share": 0.12
+      },
+      {
+        "label": "United Kingdom",
+        "share": 0.09
+      },
+      {
+        "label": "India",
+        "share": 0.08
+      },
+      {
+        "label": "Australia",
+        "share": 0.05
+      },
+      {
+        "label": "Other",
+        "share": 0.32
+      }
+    ],
+    "ages": [
+      {
+        "label": "18 To 24",
+        "share": 0.21
+      },
+      {
+        "label": "25 To 34",
+        "share": 0.39
+      },
+      {
+        "label": "35 To 44",
+        "share": 0.24
+      },
+      {
+        "label": "45 To 54",
+        "share": 0.11
+      },
+      {
+        "label": "55+",
+        "share": 0.05
+      }
+    ]
+  }
+}

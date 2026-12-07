@@ -1,0 +1,98 @@
+[
+  {
+    "id": "cover-1",
+    "label": "FREE GUIDE",
+    "title": [
+      "I Turned My",
+      "Notes App Into",
+      "A Second Brain"
+    ],
+    "image": "/demo/covers/scene-1.svg",
+    "accent": "#e5484d",
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "cover-2",
+    "label": "AI TOOL",
+    "title": [
+      "3 AI Tools",
+      "I Use",
+      "Every Morning"
+    ],
+    "image": "/demo/covers/scene-2.svg",
+    "accent": "#2f6bff",
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "cover-3",
+    "label": "MY STORY",
+    "title": [
+      "How I Plan A",
+      "Week Of Content",
+      "In 1 Hour"
+    ],
+    "image": "/demo/covers/scene-3.svg",
+    "accent": "#16a34a",
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "cover-4",
+    "label": "FREE TEMPLATE",
+    "title": [
+      "This Free Tool",
+      "Writes Better Hooks",
+      "Than Me"
+    ],
+    "image": "/demo/covers/scene-4.svg",
+    "accent": "#f59e0b",
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "cover-5",
+    "label": "TUTORIAL",
+    "title": [
+      "Stop Editing",
+      "Videos Like",
+      "It's 2020"
+    ],
+    "image": "/demo/covers/scene-5.svg",
+    "accent": "#8b5cf6",
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "cover-6",
+    "label": "FREE PROMPT",
+    "title": [
+      "My $0",
+      "Content Studio",
+      "Setup"
+    ],
+    "image": "/demo/covers/scene-6.svg",
+    "accent": "#0ea5e9",
+    "updatedAt": "2026-11-22"
+  },
+  {
+    "id": "cover-7",
+    "label": "BEHIND THE SCENES",
+    "title": [
+      "How I Batch",
+      "Film 10 Videos",
+      "In One Afternoon"
+    ],
+    "image": "/demo/covers/scene-7.svg",
+    "accent": "#e5484d",
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "id": "cover-8",
+    "label": "TOOLKIT",
+    "title": [
+      "The Only",
+      "Analytics Number",
+      "That Matters"
+    ],
+    "image": "/demo/covers/scene-8.svg",
+    "accent": "#2f6bff",
+    "updatedAt": "2026-11-16"
+  }
+]

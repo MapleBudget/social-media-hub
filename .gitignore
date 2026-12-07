@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Social Media Hub
+/src/generated/
+/data/live/
+.env*.local
+.env
+# BoardUI Pro components are licensed per developer and must never be committed to a public repo
+/src/components/boardui-pro/
+/src/components/boardui/
+/boardui.json
+/.shots/
+!.env.example

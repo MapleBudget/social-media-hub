@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Social Media Hub
 
-## Getting Started
+**Your social media command center: views, engagement, net followers, a posting calendar, a brand deals board and a cover editor, all in one place.**
 
-First, run the development server:
+I built this with Claude to run my own content as a part-time creator. It shows how every post is doing, what to post next, which brands are in the pipeline and who still owes me money. This is the open-source version, so you can run your own for free.
+
+![The Home dashboard](docs/screenshots/home.png)
+
+| Brand Deals | Calendar | Covers |
+|---|---|---|
+| ![Brand deals board](docs/screenshots/deals.png) | ![Posting calendar](docs/screenshots/calendar.png) | ![Cover editor](docs/screenshots/covers.png) |
+
+## What's Inside
+
+- **Home:** views, engagement rate, net followers and sends per 1,000 people reached, with charts for daily views, follower gains, your best day to post, your audience and your top posts. Filter by platform and by 7, 30 or 90 days.
+- **Calendar:** plan every video from idea to posted. Drag a post to another day to reschedule it.
+- **Brand Deals:** a kanban board from Prospect to Paid. It totals your open pipeline and shows exactly who still owes you money, with overdue payments flagged.
+- **Covers:** upload a video, scrub to the frame you like, write the title and export a 1080x1920 cover. It all happens in your browser.
+- **Settings:** connect your real accounts, and back up or restore your data.
+
+It starts with made-up demo numbers, so you can try everything right away.
+
+## Quick Start
+
+You need [Node.js](https://nodejs.org) 20 or newer.
 
 ```bash
+git clone https://github.com/MapleBudget/social-media-hub.git
+cd social-media-hub
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Connect Your Real Numbers With Composio
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+[Composio](https://composio.dev) handles the logins for Instagram and YouTube, so you never paste a password or an API token into this app.
 
-## Learn More
+1. Install the Composio CLI: `curl -fsSL https://composio.dev/install | sh`
+2. Log in: `composio login`
+3. Connect your accounts: `composio link instagram` and `composio link youtube`. Instagram needs a Business or Creator account.
+4. Pull your numbers: `npm run sync`. This saves them to `data/live/metrics.json`, which is never committed.
+5. Run the hub with your data: `npm run dev:live`
 
-To learn more about Next.js, take a look at the following resources:
+Run `npm run sync` again whenever you want fresh numbers.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+**Prefer an API key?** Create a project in the Composio dashboard, connect Instagram and YouTube there, copy `.env.example` to `.env.local` and set `COMPOSIO_API_KEY`. `npm run sync` uses the key instead of the CLI.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**What gets pulled:** your Instagram profile, follower count, daily reach and follower gains for the last 30 days, and your recent Reels with views, reach, likes, comments, shares, saves and average watch time. From YouTube, your subscriber count. TikTok isn't supported yet.
 
-## Deploy on Vercel
+## Get The Nelson Look (BoardUI Pro)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+This repo uses [shadcn/ui](https://ui.shadcn.com) and [Recharts](https://recharts.org), which are free. My own hub uses **[BoardUI Pro](https://boardui.com/?via=NelsonXLee)** for the calendar, the project board, the marketing dashboard and the charts. BoardUI Pro is a paid component library, so it can't be included here, but if you have a license, Claude Code can swap it in for you in a few minutes.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Get BoardUI Pro: **https://boardui.com/?via=NelsonXLee** (that's my affiliate link, thanks for the support).
+2. Open this folder in [Claude Code](https://claude.com/claude-code) and paste this prompt:
+
+```text
+I have a BoardUI Pro license. Replace the shadcn/ui components in this project with BoardUI to get the Nelson look.
+
+1. Add the BoardUI MCP server (claude mcp add boardui -- npx -y boardui@latest mcp) and log in with my license: npx boardui login <MY LICENSE KEY>
+2. Run npx boardui init, and use a boardui.json so every BoardUI file goes in src/components/boardui/ (that folder is already in .gitignore).
+3. Install template-marketing, calendar, project-board, stat-cards, area-chart-card, earnings-chart-card, bar-list-card, data-table, app-shell and sidebar.
+4. Rebuild each page with BoardUI, keeping every data function, type and saved-data key exactly as it is:
+   - Shell (src/app/layout.tsx and src/components/hub/app-sidebar.tsx): BoardUI app-shell and sidebar with the same Home, Calendar, Brand Deals, Covers and Settings links.
+   - Home (src/app/page.tsx): the template-marketing layout, BoardUI stat-cards, chart cards for views, net followers and best day to post, and a data-table for Top Posts. Keep using summary(), series(), bestDay() and postsIn() from src/lib/metrics.ts.
+   - Calendar (src/app/calendar/page.tsx): the BoardUI calendar, with drag to reschedule still saving through useStored("calendar").
+   - Brand Deals (src/app/deals/page.tsx): the BoardUI project-board with the same COLUMNS, still saving through useStored("deals"), and keep the Owes Me total.
+   - Covers and Settings: BoardUI cards and form controls. Keep src/lib/cover-canvas.ts as is.
+5. Remove the shadcn components that are no longer used.
+6. Run npm run lint and npm run build, fix anything that fails, then start the dev server and show me each page.
+
+BoardUI Pro code is licensed per developer, so never commit it to a public repository. If this folder is a fork of the public repo, keep it private or keep the BoardUI files ignored.
+```
+
+Don't have Pro? Everything works with the free shadcn version, and you can restyle it however you like.
+
+## Deploy It
+
+The hub builds to plain static files, so it runs anywhere.
+
+**Cloudflare Pages (free):** connect your fork in the Cloudflare dashboard with build command `npm run build` and output directory `out`. Or deploy from your computer with `npm run build && npx wrangler pages deploy out`.
+
+**With your real numbers:** run `npm run sync`, then `npm run build:live`, then deploy the `out` folder. Your numbers are baked into the build, so only deploy it somewhere private, or behind [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/), if you don't want them public.
+
+## Make It Yours
+
+| Part | Where |
+|---|---|
+| Pages | `src/app/` (Home, `calendar/`, `deals/`, `covers/`, `settings/`) |
+| Metric math (totals, deltas, best day) | `src/lib/metrics.ts` |
+| Deal stages, content statuses | `src/app/deals/page.tsx`, `src/lib/content.ts` |
+| Cover layout | `src/lib/cover-canvas.ts` |
+| Colours and fonts | `src/app/globals.css` |
+| Demo data | `scripts/generate-demo.mjs` (run `npm run demo:data`) |
+| Composio sync | `scripts/sync-composio.mjs` |
+
+There's also a Claude Code skill in `.claude/skills/social-media-hub/` that knows how to set up, customize and deploy this project. Just ask Claude.
+
+## Privacy
+
+- Your deals, calendar and covers are saved in your own browser (localStorage). Download a backup from Settings to move them.
+- Your metrics stay on your computer in `data/live/`, which is git-ignored.
+- No analytics, no tracking and no server.
+
+## Credits
+
+Built by [Nelson Lee](https://www.instagram.com/nelsonxlee) with Claude. Components from [shadcn/ui](https://ui.shadcn.com), charts by [Recharts](https://recharts.org), and connections by [Composio](https://composio.dev).
+
+## License
+
+[MIT](LICENSE)
