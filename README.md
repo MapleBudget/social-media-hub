@@ -4,15 +4,27 @@
 
 I built this with Claude to run my own content as a part-time creator. It shows how every post is doing, what to post next, which brands are in the pipeline and who still owes me money. This is the open-source version, so you can run your own for free.
 
-**[See the live demo →](https://socialmediahub.mvci.holdings)**
+**[See The Live Demo →](https://socialmediahub.mvci.holdings)**
 
 ![The Home dashboard with the BoardUI Pro look](docs/screenshots/pro-home.webp)
 
-*The Nelson look, built with BoardUI Pro ([see below to get it](#get-the-nelson-look-boardui-pro)).*
+*The Nelson look, built with BoardUI Pro ([See Below To Get It](#get-the-nelson-look-boardui-pro)).*
 
-| Calendar | Brand Deals | Covers | On Your Phone |
-|---|---|---|---|
-| ![Posting calendar, Pro look](docs/screenshots/pro-calendar.webp) | ![Brand deals project board, Pro look](docs/screenshots/pro-deals.webp) | ![Cover editor, Pro look](docs/screenshots/pro-covers.webp) | ![Home on a phone, Pro look](docs/screenshots/pro-phone-home.webp) |
+#### Calendar
+
+![Posting calendar, Pro look](docs/screenshots/pro-calendar.webp)
+
+#### Brand Deals
+
+![Brand deals project board, Pro look](docs/screenshots/pro-deals.webp)
+
+#### Covers
+
+![Cover editor, Pro look](docs/screenshots/pro-covers.webp)
+
+#### On Your Phone
+
+<img src="docs/screenshots/pro-phone-home.webp" alt="Home on a phone, Pro look" width="320">
 
 > **What you get from this repo:** the free version, built on [shadcn/ui](https://ui.shadcn.com) and [Recharts](https://recharts.org). It has every page and feature shown above. The screenshots above are my own copy after swapping in BoardUI Pro, a paid component library. The swap takes one Claude Code prompt if you have a license, and it's below.
 
@@ -20,9 +32,21 @@ I built this with Claude to run my own content as a part-time creator. It shows 
 
 This is what you get when you clone the repo:
 
-| Home | Calendar | Brand Deals | Covers |
-|---|---|---|---|
-| ![Home, free version](docs/screenshots/free-home.webp) | ![Calendar, free version](docs/screenshots/free-calendar.webp) | ![Brand deals, free version](docs/screenshots/free-deals.webp) | ![Covers, free version](docs/screenshots/free-covers.webp) |
+#### Home
+
+![Home, free version](docs/screenshots/free-home.webp)
+
+#### Calendar
+
+![Calendar, free version](docs/screenshots/free-calendar.webp)
+
+#### Brand Deals
+
+![Brand deals, free version](docs/screenshots/free-deals.webp)
+
+#### Covers
+
+![Covers, free version](docs/screenshots/free-covers.webp)
 
 ## Get The Nelson Look (BoardUI Pro)
 
