@@ -4,11 +4,52 @@
 
 I built this with Claude to run my own content as a part-time creator. It shows how every post is doing, what to post next, which brands are in the pipeline and who still owes me money. This is the open-source version, so you can run your own for free.
 
-![The Home dashboard](docs/screenshots/home.png)
+**[See the live demo →](https://socialmediahub.mvci.holdings)**
 
-| Brand Deals | Calendar | Covers |
-|---|---|---|
-| ![Brand deals board](docs/screenshots/deals.png) | ![Posting calendar](docs/screenshots/calendar.png) | ![Cover editor](docs/screenshots/covers.png) |
+![The Home dashboard with the BoardUI Pro look](docs/screenshots/pro-home.webp)
+
+*The Nelson look, built with BoardUI Pro ([see below to get it](#get-the-nelson-look-boardui-pro)).*
+
+| Calendar | Brand Deals | Covers | On Your Phone |
+|---|---|---|---|
+| ![Posting calendar, Pro look](docs/screenshots/pro-calendar.webp) | ![Brand deals project board, Pro look](docs/screenshots/pro-deals.webp) | ![Cover editor, Pro look](docs/screenshots/pro-covers.webp) | ![Home on a phone, Pro look](docs/screenshots/pro-phone-home.webp) |
+
+> **What you get from this repo:** the free version, built on [shadcn/ui](https://ui.shadcn.com) and [Recharts](https://recharts.org). It has every page and feature shown above. The screenshots above are my own copy after swapping in BoardUI Pro, a paid component library. The swap takes one Claude Code prompt if you have a license, and it's below.
+
+### Free Version (shadcn/ui)
+
+This is what you get when you clone the repo:
+
+| Home | Calendar | Brand Deals | Covers |
+|---|---|---|---|
+| ![Home, free version](docs/screenshots/free-home.webp) | ![Calendar, free version](docs/screenshots/free-calendar.webp) | ![Brand deals, free version](docs/screenshots/free-deals.webp) | ![Covers, free version](docs/screenshots/free-covers.webp) |
+
+## Get The Nelson Look (BoardUI Pro)
+
+The code in this repo is the free shadcn/ui version. My own hub, the one at the top of this page, uses **[BoardUI Pro](https://boardui.com/?via=NelsonXLee)** for the calendar, the project board, the marketing dashboard and the charts. BoardUI Pro is a paid component library, so it can't be included here, but if you have a license, Claude Code can swap it in for you in a few minutes.
+
+1. Get BoardUI Pro: **https://boardui.com/?via=NelsonXLee** (that's my affiliate link, thanks for the support).
+2. Open this folder in [Claude Code](https://claude.com/claude-code) and paste this prompt:
+
+```text
+I have a BoardUI Pro license. Replace the shadcn/ui components in this project with BoardUI to get the Nelson look.
+
+1. Add the BoardUI MCP server (claude mcp add boardui -- npx -y boardui@latest mcp) and log in with my license: npx boardui login <MY LICENSE KEY>
+2. Run npx boardui init, and use a boardui.json so every BoardUI file goes in src/components/boardui/ (that folder is already in .gitignore).
+3. Install template-marketing, calendar, project-board, stat-cards, area-chart-card, earnings-chart-card, bar-list-card, data-table, app-shell and sidebar.
+4. Rebuild each page with BoardUI, keeping every data function, type and saved-data key exactly as it is:
+   - Shell (src/app/layout.tsx and src/components/hub/app-sidebar.tsx): BoardUI app-shell and sidebar with the same Home, Calendar, Brand Deals, Covers and Settings links.
+   - Home (src/app/page.tsx): the template-marketing layout, BoardUI stat-cards, chart cards for views, net followers and best day to post, and a data-table for Top Posts. Keep using summary(), series(), bestDay() and postsIn() from src/lib/metrics.ts.
+   - Calendar (src/app/calendar/page.tsx): the BoardUI calendar, with drag to reschedule still saving through useStored("calendar").
+   - Brand Deals (src/app/deals/page.tsx): the BoardUI project-board with the same COLUMNS, still saving through useStored("deals"), and keep the Owes Me total.
+   - Covers and Settings: BoardUI cards and form controls. Keep src/lib/cover-canvas.ts as is.
+5. Remove the shadcn components that are no longer used.
+6. Run npm run lint and npm run build, fix anything that fails, then start the dev server and show me each page.
+
+BoardUI Pro code is licensed per developer, so never commit it to a public repository. If this folder is a fork of the public repo, keep it private or keep the BoardUI files ignored.
+```
+
+Don't have Pro? Everything works with the free shadcn version, and you can restyle it however you like.
 
 ## What's Inside
 
@@ -48,33 +89,6 @@ Run `npm run sync` again whenever you want fresh numbers.
 **Prefer an API key?** Create a project in the Composio dashboard, connect Instagram and YouTube there, copy `.env.example` to `.env.local` and set `COMPOSIO_API_KEY`. `npm run sync` uses the key instead of the CLI.
 
 **What gets pulled:** your Instagram profile, follower count, daily reach and follower gains for the last 30 days, and your recent Reels with views, reach, likes, comments, shares, saves and average watch time. From YouTube, your subscriber count. TikTok isn't supported yet.
-
-## Get The Nelson Look (BoardUI Pro)
-
-This repo uses [shadcn/ui](https://ui.shadcn.com) and [Recharts](https://recharts.org), which are free. My own hub uses **[BoardUI Pro](https://boardui.com/?via=NelsonXLee)** for the calendar, the project board, the marketing dashboard and the charts. BoardUI Pro is a paid component library, so it can't be included here, but if you have a license, Claude Code can swap it in for you in a few minutes.
-
-1. Get BoardUI Pro: **https://boardui.com/?via=NelsonXLee** (that's my affiliate link, thanks for the support).
-2. Open this folder in [Claude Code](https://claude.com/claude-code) and paste this prompt:
-
-```text
-I have a BoardUI Pro license. Replace the shadcn/ui components in this project with BoardUI to get the Nelson look.
-
-1. Add the BoardUI MCP server (claude mcp add boardui -- npx -y boardui@latest mcp) and log in with my license: npx boardui login <MY LICENSE KEY>
-2. Run npx boardui init, and use a boardui.json so every BoardUI file goes in src/components/boardui/ (that folder is already in .gitignore).
-3. Install template-marketing, calendar, project-board, stat-cards, area-chart-card, earnings-chart-card, bar-list-card, data-table, app-shell and sidebar.
-4. Rebuild each page with BoardUI, keeping every data function, type and saved-data key exactly as it is:
-   - Shell (src/app/layout.tsx and src/components/hub/app-sidebar.tsx): BoardUI app-shell and sidebar with the same Home, Calendar, Brand Deals, Covers and Settings links.
-   - Home (src/app/page.tsx): the template-marketing layout, BoardUI stat-cards, chart cards for views, net followers and best day to post, and a data-table for Top Posts. Keep using summary(), series(), bestDay() and postsIn() from src/lib/metrics.ts.
-   - Calendar (src/app/calendar/page.tsx): the BoardUI calendar, with drag to reschedule still saving through useStored("calendar").
-   - Brand Deals (src/app/deals/page.tsx): the BoardUI project-board with the same COLUMNS, still saving through useStored("deals"), and keep the Owes Me total.
-   - Covers and Settings: BoardUI cards and form controls. Keep src/lib/cover-canvas.ts as is.
-5. Remove the shadcn components that are no longer used.
-6. Run npm run lint and npm run build, fix anything that fails, then start the dev server and show me each page.
-
-BoardUI Pro code is licensed per developer, so never commit it to a public repository. If this folder is a fork of the public repo, keep it private or keep the BoardUI files ignored.
-```
-
-Don't have Pro? Everything works with the free shadcn version, and you can restyle it however you like.
 
 ## Deploy It
 
