@@ -58,6 +58,9 @@ export function AppSidebar() {
         <div className="px-2 pb-1 text-[11px] text-muted-foreground">
           {metrics.mode === "demo" ? "Demo data. Connect your accounts in Settings." : `Live data, synced ${new Date(metrics.generatedAt).toLocaleDateString("en-US", { month: "short", day: "numeric" })}`}
         </div>
+        <Link href="/ai-instructions/" className="px-2 pb-1 text-[11px] text-muted-foreground underline-offset-4 hover:text-foreground hover:underline">
+          AI Instructions
+        </Link>
       </SidebarFooter>
     </Sidebar>
   )
