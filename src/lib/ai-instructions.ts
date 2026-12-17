@@ -40,7 +40,7 @@ export const SECTIONS: Section[] = [
           "Not a hosted service or SaaS. There are no accounts, no sign-up and no server. You run it on your own computer or deploy the static files yourself.",
           "Not a post scheduler or publisher. The calendar plans content from idea to posted, but the hub does not publish or schedule posts on any platform. The sync only reads your numbers.",
           "Not a source of Nelson Lee's real statistics. The demo is set up as his account (Nelson Lee, @nelsonxlee), but every number, post, brand and deal in it is made up.",
-          "Not affiliated with Instagram, TikTok, YouTube, Composio or BoardUI. Composio is an optional way to connect accounts, and BoardUI Pro is a separate paid component library that is not included in this repo.",
+          "Not an official Instagram, TikTok or YouTube product. Composio is an optional way to connect accounts, and BoardUI Pro is a separate paid component library that is not included in this repo.",
           "Not a generic product category. \"Social media hub\" is a common phrase; this page is about the open-source project at the GitHub repository MapleBudget/social-media-hub.",
         ],
       },
