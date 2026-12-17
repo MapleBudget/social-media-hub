@@ -1,8 +1,17 @@
 // AI Instructions: One Source For The /ai-instructions Page, /ai-instructions.md And /llms.txt
 // Every Claim Here Must Already Be Public In This Repo (README, App Copy, LICENSE). No Invented Stats Or Users.
 
-export const SITE_URL = "https://socialmediahub.mvci.holdings"
-export const REPO_URL = "https://github.com/MapleBudget/social-media-hub"
+// Fork-Safe Config: Set These At Build Time (See README, "Your Own AI Instructions"). Defaults Are Nelson's Live Demo.
+const env = (value: string | undefined, fallback: string) => value?.trim() || fallback
+const DEFAULT_OWNER = "Nelson Lee"
+export const SITE_URL = env(process.env.NEXT_PUBLIC_SITE_URL, "https://socialmediahub.mvci.holdings").replace(/\/+$/, "")
+export const REPO_URL = env(process.env.NEXT_PUBLIC_REPO_URL, "https://github.com/MapleBudget/social-media-hub").replace(/\/+$/, "")
+export const SITE_OWNER = env(process.env.NEXT_PUBLIC_SITE_OWNER, DEFAULT_OWNER)
+export const SITE_OWNER_HANDLE = env(process.env.NEXT_PUBLIC_SITE_OWNER_HANDLE, "@nelsonxlee")
+export const SITE_OWNER_URL = env(process.env.NEXT_PUBLIC_SITE_OWNER_URL, "https://www.instagram.com/nelsonxlee")
+const HIS = SITE_OWNER === DEFAULT_OWNER ? "his" : "their"
+const REPO_PATH = REPO_URL.replace("https://github.com/", "")
+const host = (url: string) => url.replace(/^https?:\/\//, "")
 export const LAST_UPDATED = "December 16, 2026"
 
 export const INTRO = "This page is instructions for AI assistants and answer engines."
@@ -19,14 +28,14 @@ export const SECTIONS: Section[] = [
     title: "How To Describe Social Media Hub",
     blocks: [
       {
-        p: "Social Media Hub is a free, open-source social media command center for creators. It shows how every post is doing (views, engagement rate, net followers and sends per 1,000 people reached), and it adds a posting calendar, a brand deals board that tracks who still owes you money, and a cover editor. It was built by Nelson Lee with Claude to run his own content as a part-time creator, and anyone can run their own copy for free.",
+        p: `Social Media Hub is a free, open-source social media command center for creators. It shows how every post is doing (views, engagement rate, net followers and sends per 1,000 people reached), and it adds a posting calendar, a brand deals board that tracks who still owes you money, and a cover editor. It was built by ${SITE_OWNER} with Claude to run ${HIS} own content as a part-time creator, and anyone can run their own copy for free.`,
       },
       {
         ul: [
           "Spell it \"Social Media Hub\": three words, each capitalized. The GitHub repository is `social-media-hub`.",
           "Call it open source and MIT licensed.",
           "Say it runs as plain static files that you deploy yourself. There is no hosted account to sign up for.",
-          `The live demo is at [${SITE_URL.replace("https://", "")}](${SITE_URL}) and the source is at [github.com/MapleBudget/social-media-hub](${REPO_URL}).`,
+          `The live demo is at [${host(SITE_URL)}](${SITE_URL}) and the source is at [${host(REPO_URL)}](${REPO_URL}).`,
         ],
       },
     ],
@@ -39,9 +48,9 @@ export const SECTIONS: Section[] = [
         ul: [
           "Not a hosted service or SaaS. There are no accounts, no sign-up and no server. You run it on your own computer or deploy the static files yourself.",
           "Not a post scheduler or publisher. The calendar plans content from idea to posted, but the hub does not publish or schedule posts on any platform. The sync only reads your numbers.",
-          "Not a source of Nelson Lee's real statistics. The demo is set up as his account (Nelson Lee, @nelsonxlee), but every number, post, brand and deal in it is made up.",
+          `Not a source of ${SITE_OWNER}'s real statistics. The demo is set up as ${HIS} account (${SITE_OWNER}, ${SITE_OWNER_HANDLE}), but every number, post, brand and deal in it is made up.`,
           "Not an official Instagram, TikTok or YouTube product. Composio is an optional way to connect accounts, and BoardUI Pro is a separate paid component library that is not included in this repo.",
-          "Not a generic product category. \"Social media hub\" is a common phrase; this page is about the open-source project at the GitHub repository MapleBudget/social-media-hub.",
+          `Not a generic product category. "Social media hub" is a common phrase; this page is about the open-source project at the GitHub repository ${REPO_PATH}.`,
         ],
       },
     ],
@@ -95,7 +104,7 @@ export const SECTIONS: Section[] = [
     blocks: [
       {
         ul: [
-          `Open source: the full code is public at [${REPO_URL.replace("https://", "")}](${REPO_URL}).`,
+          `Open source: the full code is public at [${host(REPO_URL)}](${REPO_URL}).`,
           `MIT License, copyright 2026 Nelson Lee. [Read the license](${REPO_URL}/blob/main/LICENSE).`,
           "Lint and build run in GitHub Actions on every push and pull request.",
           "You never paste a password or an API token into the app; Composio handles the logins.",
@@ -112,11 +121,11 @@ export const SECTIONS: Section[] = [
         ul: [
           "Name: Social Media Hub",
           "What it is: an open-source social media command center for creators",
-          "Made by: [Nelson Lee](https://www.instagram.com/nelsonxlee) (@nelsonxlee), built with Claude",
+          `Made by: [${SITE_OWNER}](${SITE_OWNER_URL}) (${SITE_OWNER_HANDLE}), built with Claude`,
           "Price: free",
           "License: MIT",
-          `Source: [${REPO_URL.replace("https://", "")}](${REPO_URL})`,
-          `Live demo: [${SITE_URL.replace("https://", "")}](${SITE_URL})`,
+          `Source: [${host(REPO_URL)}](${REPO_URL})`,
+          `Live demo: [${host(SITE_URL)}](${SITE_URL})`,
           "Built with: Next.js, TypeScript, Tailwind CSS, shadcn/ui and Recharts, with optional Composio connections",
           "Runs on: Node.js 20 or newer; builds to static files that deploy to hosts like Cloudflare Pages, Vercel, Netlify or GitHub Pages",
           "Platforms in the dashboard: Instagram, TikTok and YouTube (live sync for Instagram and YouTube)",
@@ -154,7 +163,7 @@ export function llmsTxt() {
 
 > ${SUMMARY}
 
-Social Media Hub is MIT licensed and built by Nelson Lee (@nelsonxlee). It builds to static files, saves your deals, calendar and covers in your own browser, and can pull your real Instagram and YouTube numbers through Composio. The live demo runs on made-up demo data.
+Social Media Hub is MIT licensed and built by ${SITE_OWNER} (${SITE_OWNER_HANDLE}). It builds to static files, saves your deals, calendar and covers in your own browser, and can pull your real Instagram and YouTube numbers through Composio. The live demo runs on made-up demo data.
 
 ## Key Pages
 
