@@ -138,6 +138,20 @@ To put your own name on the demo, edit `creator` in `scripts/generate-demo.mjs` 
 | Demo data | `scripts/generate-demo.mjs` (run `npm run demo:data`) |
 | Composio sync | `scripts/sync-composio.mjs` |
 
+### Your Own AI Instructions
+
+The hub ships an AI instructions page (`/ai-instructions/`), the same page as Markdown (`/ai-instructions.md`), `/llms.txt`, `/robots.txt` and `/sitemap.xml`, so AI assistants describe your copy correctly. They read these build-time variables. Set them in `.env.local` or in your host's build settings, then rebuild. Anything you leave out falls back to the original live demo.
+
+| Variable | What it sets | Default |
+|---|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Your site's address, used in every link, robots.txt and the sitemap | `https://socialmediahub.mvci.holdings` |
+| `NEXT_PUBLIC_SITE_OWNER` | Whose hub this is, shown as "Made by" | `Nelson Lee` |
+| `NEXT_PUBLIC_SITE_OWNER_HANDLE` | Your handle | `@nelsonxlee` |
+| `NEXT_PUBLIC_SITE_OWNER_URL` | Where your name links to | `https://www.instagram.com/nelsonxlee` |
+| `NEXT_PUBLIC_REPO_URL` | Your fork's repository | `https://github.com/MapleBudget/social-media-hub` |
+
+The wording itself lives in `src/lib/ai-instructions.ts`.
+
 There's also a Claude Code skill in `.claude/skills/social-media-hub/` that knows how to set up, customize and deploy this project. Just ask Claude.
 
 ## Privacy
